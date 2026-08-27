@@ -1,0 +1,7 @@
+{
+  "name": "ANIMA'RA - Éducatrice Comportementaliste Chien & Chat",
+  "description": "Site officiel d'Anima'ra par Nadège : Éducation canine, comportement félin, promenades et pet-sitting à domicile sur Meylan et l'agglomération Grenobloise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
